@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>Chainsaw Bunny</title>
+  <title>电锯兔</title>
   <originaltitle>Chainsaw Bunny</originaltitle>
   <year>2019</year>
   <rating>7</rating>
@@ -11,4 +11,5 @@
   <genre>日本</genre>
   <genre>短片</genre>
   <genre>定格动画</genre>
+  <series_title>电锯兔</series_title>
 </tv>

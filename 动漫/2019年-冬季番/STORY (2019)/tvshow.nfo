@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>STORY</title>
+  <title>故事</title>
   <originaltitle>STORY</originaltitle>
   <year>2019</year>
   <plot>焦虑的女作家拯救笔下人物的心灵旅程。
@@ -12,4 +12,5 @@
   <tmdbid>12317</tmdbid>
   <genre>国产</genre>
   <genre>短片</genre>
+  <series_title>故事</series_title>
 </tv>
