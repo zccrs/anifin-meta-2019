@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>SHOP_ A Pop Opera</title>
+  <title>商店：一部流行歌剧</title>
   <originaltitle>SHOP: A Pop Opera</originaltitle>
   <year>2019</year>
-  <plot>A man walks through a store on a grocery run and learns valuable life lessons with each item crossed off the grocery list.</plot>
+  <plot>一名男子走过商店采购日常杂货，每划掉购物清单上的一件商品，便领悟到宝贵的人生哲理。</plot>
   <rating>6</rating>
   <bangumiid>540658</bangumiid>
   <tmdbid>296284</tmdbid>
@@ -13,4 +13,5 @@
   <genre>超现实</genre>
   <genre>Stauber</genre>
   <genre>定格动画</genre>
+  <series_title>商店：一部流行歌剧</series_title>
 </tv>
