@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>Ongezellig</title>
+  <title>不合群的少女</title>
   <originaltitle>Ongezellig</originaltitle>
   <year>2019</year>
-  <plot>A Dutch web cartoon created by Studio Massa. It tells the story of three adopted sisters named Maya, Coco and Mymy going through their lives.</plot>
+  <plot>由Studio Massa创作的荷兰网络动画，讲述了玛雅（Maya）、可可（Coco）和迈米（Mymy）三位被收养的姐妹经历日常生活的故事。</plot>
   <rating>6.9</rating>
   <bangumiid>428239</bangumiid>
   <tmdbid>274928</tmdbid>
@@ -13,4 +13,5 @@
   <genre>原创</genre>
   <genre>短片</genre>
   <genre>4chan</genre>
+  <series_title>不合群的少女</series_title>
 </tv>
