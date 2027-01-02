@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>gen_LOCK</title>
+  <title>gen:LOCK（基因锁）</title>
   <originaltitle>gen:LOCK</originaltitle>
   <year>2019</year>
-  <plot>Fifty years in the future, an oppressive authoritarian force threatens to conquer the world. A daring team is recruited to pilot a new form of weaponized neuroscience that powers devastating mecha, but they must be willing to sacrifice everything to save the world.</plot>
+  <plot>五十年后的未来，一股高压独裁势力威胁着要征服世界。一支勇敢的团队被招募来驾驶一种新型武器化神经科学技术，该技术能够驱动极具毁灭性的机甲，但为了拯救世界，他们必须做好牺牲一切的准备。</plot>
   <rating>6.9</rating>
   <bangumiid>272905</bangumiid>
   <tmdbid>86233</tmdbid>
@@ -13,4 +13,5 @@
   <genre>WEB</genre>
   <genre>RoosterTeeth</genre>
   <genre>TV</genre>
+  <series_title>gen:LOCK（基因锁）</series_title>
 </tv>
