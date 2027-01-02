@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>Supermarket Flowers</title>
+  <title>超市鲜花</title>
   <originaltitle>Supermarket Flowers</originaltitle>
   <year>2019</year>
-  <plot>An animated music video of Ed Sheeran’s song Supermarket Flowers from his third studio album, "÷(divide)". The video was directed by Yoriko Hoshi, who’s a winner of a prestigious award: Tezuka Osamu Cultural Prize. The video consists of a heartwarming story, featuring Ed Sheeran and his beloved cats, Calippo and Dorito.</plot>
+  <plot>艾德·希兰（Ed Sheeran）第三张录音室专辑《÷(divide)》中歌曲《Supermarket Flowers》的动画音乐视频。该视频由曾荣获权威奖项“手冢治虫文化奖”的星余里子执导。视频讲述了一个温馨感人的故事，主角是艾德·希兰以及他心爱的猫咪Calippo和Dorito。</plot>
   <rating>5.7</rating>
   <bangumiid>404755</bangumiid>
   <genre>短片</genre>
@@ -12,4 +12,5 @@
   <genre>MV・PV・CM</genre>
   <genre>泉田尚美</genre>
   <genre>WEB</genre>
+  <series_title>超市鲜花</series_title>
 </tv>
